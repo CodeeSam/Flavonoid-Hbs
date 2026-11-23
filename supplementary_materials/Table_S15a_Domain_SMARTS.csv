@@ -1,0 +1,9 @@
+pattern_name,smarts
+flavone_flavonol_core,O=c1cc(-c2ccccc2)oc2ccccc12
+flavanone_core,O=C1CC(Oc2ccccc2)Oc2ccccc12
+isoflavone_like,O=c1c(-c2ccccc2)coc2ccccc12
+chalcone_like,O=CC=Cc1ccccc1
+chromone_core,O=c1ccoc2ccccc12
+coumarin_core,O=c1oc2ccccc2cc1
+benzopyran_core,c1ccc2occc2c1
+phenylbenzopyran_broad,c1ccc(cc1)-c1oc2ccccc2cc1

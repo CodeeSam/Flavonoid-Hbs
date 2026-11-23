@@ -1,0 +1,4 @@
+split,molecules,scaffolds,median_encoded_length,max_encoded_length,overlength_sequences,median_MolWt,median_heavy_atoms,median_rings
+train,1353,391,50.0,143,3,385.4160000000001,28.0,3.0
+validation,188,62,46.5,140,2,354.12750000000017,25.0,3.0
+test,148,49,62.0,135,2,462.38500000000016,33.0,4.0

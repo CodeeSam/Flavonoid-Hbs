@@ -1,0 +1,10 @@
+stage,source,molecules
+raw,chembl,1644
+raw,pubchem_similarity,84
+raw,fallback_seed,30
+standardized_heavyatom_filtered,chembl,1619
+standardized_heavyatom_filtered,pubchem_similarity,63
+standardized_heavyatom_filtered,fallback_seed,27
+curated,chembl,1617
+curated,pubchem_similarity,45
+curated,fallback_seed,27

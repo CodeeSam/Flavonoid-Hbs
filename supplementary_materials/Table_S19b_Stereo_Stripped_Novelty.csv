@@ -1,0 +1,4 @@
+dataset,molecules,exact_novel,novel_after_stereo_stripping,corpus_matches_after_stereo_stripping
+all_unique,12436,12136,11796,640
+exact_novel_unique,12136,12136,11796,340
+passed_candidates,2371,2371,2367,4

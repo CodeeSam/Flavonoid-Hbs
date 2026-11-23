@@ -1,0 +1,6 @@
+candidate_id,canonical_smiles,standard_inchikey,formula,exact_mass_Da,exact_match_in_saved_1689_corpus,exact_match_in_standardised_saved_raw_records,max_reference_corpus_tanimoto,external_database_identity_lookup
+FGHBS_00418,O=c1c(-c2cc(O)cc(O)c2)coc2cc(O)cc(O)c12,XCLBJTYTTUIYQL-UHFFFAOYSA-N,C15H10O6,286.04773804,False,False,0.7714285714285715,Not evaluated
+FGHBS_01243,COc1c(OC)c(OC)c2c(=O)cc(-c3ccc(O)cc3O)oc2c1O,YQNJHSOCNPEQGN-UHFFFAOYSA-N,C18H16O8,360.08451747199996,False,False,0.52,Not evaluated
+FGHBS_01984,Oc1ccc(C2Cc3cc(O)cc(O)c3OC2O)cc1,BSQHNOOZKMIRMA-UHFFFAOYSA-N,C15H14O5,274.08412354800004,False,False,0.3958333333333333,Not evaluated
+FGHBS_02069,O=c1c(-c2cc(O)cc(O)c2)coc2cc(O)ccc12,FQUUMQNYCLGCCK-UHFFFAOYSA-N,C15H10O5,270.05282342000004,False,False,0.7941176470588235,Not evaluated
+FGHBS_02171,CC(C)Oc1cc(-c2oc3cc(O)cc(O)c3c(=O)c2O)ccc1O,PACQHWOFEFBFAF-UHFFFAOYSA-N,C18H16O7,344.089602852,False,False,0.7659574468085106,Not evaluated

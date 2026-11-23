@@ -1,0 +1,4 @@
+compound,frame_count,reported_protein_chain,protein_residues,protein_CA_final_A,ligand_after_protein_fit_final_A,ligand_internal_final_A,last_250_frames_ligand_after_protein_fit_mean_A,last_250_frames_ligand_after_protein_fit_population_sd_A,four_residue_contact_fraction_full,four_residue_contact_fraction_last_250,any_exported_contact_fraction_last_250,MolSA_min_A2,MolSA_max_A2
+FGHBS_00418,1002,C,141,2.028,15.171,0.587,14.937644,0.48196619514650607,0.45708582834331335,0.256,1.0,241.611,250.362
+Voxelotor,1002,C,141,2.062,35.257,1.675,8.609092,4.778004079899472,0.656686626746507,0.636,0.912,287.282,331.445
+FGHBS_01243,1002,C,141,2.002,21.788,1.036,22.39766,1.4685969686745237,0.043912175648702596,0.0,0.876,305.245,321.361
