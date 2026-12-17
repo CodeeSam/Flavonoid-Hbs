@@ -1,0 +1,38 @@
+manuscript_table,manuscript_endpoint,export_field,export_unit_or_scale,manuscript_transformation,interpretation
+3,Exact molecular mass,MW,Da,None; numerical rounding for display,Exported descriptor values match exact molecular masses; these differ from the average molecular weights used during filtering.
+3,Hydrogen-bond acceptors,nHA,count,None; numerical rounding for display,Number of hydrogen-bond acceptors.
+3,Hydrogen-bond donors,nHD,count,None; numerical rounding for display,Number of hydrogen-bond donors.
+3,TPSA,TPSA,Å²,None; numerical rounding for display,Topological polar surface area.
+3,logS,logS,log10(mol/L),None; numerical rounding for display,Predicted aqueous solubility on the log10(mol/L) scale.
+3,logP,logP,log10 partition coefficient,None; numerical rounding for display,Octanol/water partition coefficient on a logarithmic scale.
+3,Lipinski violations,Lipinski,count,None; numerical rounding for display,Count of Lipinski rule violations.
+4,Caco-2,caco2,log10(cm/s),None,Predicted permeability
+4,MDCK,MDCK,"cm/s, following ADMETlab 3.0 platform labelling",log10(value),Predicted MDCK permeability; log10 is a display transformation of the platform output and does not independently establish permeability calibration or erythrocyte exposure.
+4,Poor HIA,hia,probability 0–1,None,Positive class: poor human intestinal absorption (<30%); not percent absorption.
+4,Fu,Fu,percent,None,Predicted unbound fraction; independent model from PPB.
+5,PPB,PPB,percent,None,Predicted plasma protein binding; independently predicted from Fu.
+5,logVDss,VDss,L/kg,log10(value),Predicted steady-state volume of distribution.
+5,MRP1,MRP1,probability 0–1,None,Positive class: inhibitor of the named transporter; not substrate status or an inhibition concentration.
+5,OATP1B1,OATP1B1,probability 0–1,None,Positive class: inhibitor of the named transporter; not substrate status or an inhibition concentration.
+5,OATP1B3,OATP1B3,probability 0–1,None,Positive class: inhibitor of the named transporter; not substrate status or an inhibition concentration.
+5,BCRP,BCRP,probability 0–1,None,Positive class: inhibitor of the named transporter; not substrate status or an inhibition concentration.
+5,BSEP,BSEP,probability 0–1,None,Positive class: inhibitor of the named transporter; not substrate status or an inhibition concentration.
+5,BBB,BBB,probability 0–1,None,Positive class: blood–brain-barrier penetration.
+6,CYP1A2,CYP1A2-sub,probability 0–1,None,Positive class: substrate of the named enzyme; distinct from the corresponding -inh output.
+6,CYP2C19,CYP2C19-sub,probability 0–1,None,Positive class: substrate of the named enzyme; distinct from the corresponding -inh output.
+6,CYP2C9,CYP2C9-sub,probability 0–1,None,Positive class: substrate of the named enzyme; distinct from the corresponding -inh output.
+6,CYP2D6,CYP2D6-sub,probability 0–1,None,Positive class: substrate of the named enzyme; distinct from the corresponding -inh output.
+6,CYP3A4,CYP3A4-sub,probability 0–1,None,Positive class: substrate of the named enzyme; distinct from the corresponding -inh output.
+6,CYP2B6,CYP2B6-sub,probability 0–1,None,Positive class: substrate of the named enzyme; distinct from the corresponding -inh output.
+7,Half-life,t0.5,hours,None,Predicted plasma half-life.
+7,Plasma clearance,cl-plasma,mL/min/kg,None,Predicted plasma clearance; experimental comparisons require matching biological matrix and clearance definition.
+8,Ames,Ames,probability 0–1,None,Positive Ames classification. A model output is not observed toxicity or an individual clinical risk.
+8,DILI,DILI,probability 0–1,None,Drug-induced liver injury positive class. A model output is not observed toxicity or an individual clinical risk.
+8,hERG,hERG,probability 0–1,None,hERG blocker positive class: IC50 ≤10 μM or ≥50% inhibition at 10 μM in the documented labels. A model output is not observed toxicity or an individual clinical risk.
+8,hERG (10 μM),hERG-10um,probability 0–1,None,Separate hERG blocker model; positive class IC50 ≤10 μM. A model output is not observed toxicity or an individual clinical risk.
+8,Human hepatotoxicity (H-HT),H-HT,probability 0–1,None,Human hepatotoxicity positive class; distinct from hERG and DILI. A model output is not observed toxicity or an individual clinical risk.
+8,Haematotoxicity,Hematotoxicity,probability 0–1,None,Haematotoxicity positive class. A model output is not observed toxicity or an individual clinical risk.
+8,Nephrotoxicity,Nephrotoxicity-DI,probability 0–1,None,Nephrotoxicity positive class. A model output is not observed toxicity or an individual clinical risk.
+8,Neurotoxicity,Neurotoxicity-DI,probability 0–1,None,Neurotoxicity positive class. A model output is not observed toxicity or an individual clinical risk.
+8,Ototoxicity,Ototoxicity,probability 0–1,None,Ototoxicity positive class. A model output is not observed toxicity or an individual clinical risk.
+8,Respiratory toxicity,Respiratory,probability 0–1,None,Respiratory toxicity positive class. A model output is not observed toxicity or an individual clinical risk.
